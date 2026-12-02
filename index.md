@@ -35,6 +35,21 @@ implemented in python. Further iterations will incorporate Node.js
 
 ---
 
+## LLM vulnerability testing with Giskard - NIST AI RMF
+
+[Testing an LLM agent with Giskard on NIST AI Risk Management Framework documents](https://github.com/rcuevass/Giskard_NIST_testing)
+
+Repository to explore basic capabilities of Giskard for scanning LLM-based agents for vulnerabilities.
+The agent answers questions grounded on the [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+(NIST AI 600-1, Generative AI Profile), and Giskard produces reports on detected issues such as hallucinations.
+Sample scan reports are available in the [reports](https://github.com/rcuevass/Giskard_NIST_testing/tree/main/reports) folder.
+
+<img src="images/AI_risk_mgmt_framework.jpg?raw=true"/>
+
+[View code on GitHub](https://github.com/rcuevass/Giskard_NIST_testing)
+
+---
+
 ## Mockup streamlit app - Mortgage calculator  
 
 [Implementation of basic app to show streamlit capabilities](https://github.com/rcuevass/Demo-streamlit-101)
