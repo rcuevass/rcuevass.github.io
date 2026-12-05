@@ -1,4 +1,4 @@
-# Selected  personal side projects
+# Selected  personal projects
 
 In my spare time I try to explore concepts of interest or develop models with the
 intention to stay relevant with developments in the field.
