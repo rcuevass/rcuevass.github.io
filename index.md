@@ -9,6 +9,24 @@ understanding of a concept of interest.
 
 ---
 
+## Claude Code exploration
+
+[Sandbox for exploring Claude Code capabilities](https://github.com/rcuevass/ClaudeCode-exploration)
+
+Sandbox repository to try out [Claude Code](https://www.anthropic.com/claude-code), from the CLI
+or the VS Code extension, on a small Python project: a business-days calculator with pytest tests,
+managed with uv. It covers codebase Q&A and navigation, file edits from natural-language prompts,
+plan mode, and Git workflows (branching, commits, pull requests). It also includes custom
+configuration: a project `CLAUDE.md`, a read-only `code-reviewer` subagent, and two skills,
+`new-script` (scaffolds a script and its tests from templates) and `repo-check` (runs the tests,
+checks the README and drafts a commit message).
+
+<img src="images/claude_code.jpg?raw=true"/>
+
+[View code on GitHub](https://github.com/rcuevass/ClaudeCode-exploration)
+
+---
+
 ## Claude & Amazon Bedrock exploration  
 
 [Exploration and comparison of Claude API and Amazon Bedrock](https://github.com/rcuevass/Claude-API-AWS-Development)
